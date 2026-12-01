@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 172 56" width="172" height="56" role="img" aria-label="Link LinkedIn">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+.bric { font-family: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif; }
+.mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@keyframes glowPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+.btn-glow { animation: glowPulse 2.8s ease-in-out 0.50s infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .prm-show { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .prm-hide { opacity: 0 !important; }
+}
+</style>
+<defs>
+<filter id="ul-glow" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="0.5" y="0.5" width="171" height="55" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1"/>
+<g transform="translate(43.44,16.50) scale(0.7917)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#0A66C2"/></g>
+<text x="69.9" y="31" class="bric" font-weight="700" font-size="14" fill="#F3EEE6">LinkedIn</text>
+<rect x="20" y="49" width="132" height="3" rx="1.5" fill="#FFD45C" filter="url(#ul-glow)" class="btn-glow"/>
+</svg>

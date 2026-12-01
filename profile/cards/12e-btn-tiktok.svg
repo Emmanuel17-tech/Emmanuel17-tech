@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 172 56" width="172" height="56" role="img" aria-label="Link TikTok">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+.bric { font-family: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif; }
+.mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@keyframes glowPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+.btn-glow { animation: glowPulse 2.8s ease-in-out 1.00s infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .prm-show { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .prm-hide { opacity: 0 !important; }
+}
+</style>
+<defs>
+<filter id="ul-glow" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="0.5" y="0.5" width="171" height="55" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1"/>
+<g transform="translate(50.03,16.50) scale(0.7917)"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" fill="#F3EEE6"/></g>
+<text x="76.5" y="31" class="bric" font-weight="700" font-size="14" fill="#F3EEE6">TikTok</text>
+<rect x="20" y="49" width="132" height="3" rx="1.5" fill="#8FD694" filter="url(#ul-glow)" class="btn-glow"/>
+</svg>

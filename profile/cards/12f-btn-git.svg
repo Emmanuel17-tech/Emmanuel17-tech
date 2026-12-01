@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 172 56" width="172" height="56" role="img" aria-label="Link Repos">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff;base64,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') format('woff');
+}
+.bric { font-family: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif; }
+.mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+@keyframes glowPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+.btn-glow { animation: glowPulse 2.8s ease-in-out 1.25s infinite; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .prm-show { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  .prm-hide { opacity: 0 !important; }
+}
+</style>
+<defs>
+<filter id="ul-glow" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="0.5" y="0.5" width="171" height="55" rx="18" fill="#0F1012" stroke="#26292E" stroke-width="1"/>
+<g transform="translate(51.14,16.50) scale(0.7917)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#F03C2E"/></g>
+<text x="77.6" y="31" class="bric" font-weight="700" font-size="14" fill="#F3EEE6">Repos</text>
+<rect x="20" y="49" width="132" height="3" rx="1.5" fill="#FF8A3D" filter="url(#ul-glow)" class="btn-glow"/>
+</svg>

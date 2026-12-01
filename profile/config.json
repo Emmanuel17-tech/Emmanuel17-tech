@@ -1,0 +1,196 @@
+{
+  "name": "Emmanuel Wani",
+  "username": "Emmanuel17-tech",
+  "status_bubble": "shipping code",
+  "roles": [
+    "Software Developer",
+    "Mobile & Web Developer",
+    "Full-Stack Engineer",
+    "UI/UX & Frontend Builder"
+  ],
+  "location": "Kansanga, Kampala, Uganda",
+  "college": "Software Engineering",
+  "college_years": "Completed since 2024",
+  "learning": "React Native, Next.js & Scalable Cloud APIs",
+  "about_chat": [
+    {
+      "q": "Who are you and what do you build?",
+      "a": "I'm Emmanuel Wani — a software developer from Kansanga, Kampala building mobile & web apps."
+    },
+    {
+      "q": "What's your daily engineering stack?",
+      "a": "React Native, React, Next.js, Vue.js & JavaScript paired with Node.js, Laravel, PHP & MySQL."
+    },
+    {
+      "q": "What tools power your workflow?",
+      "a": "Firebase, Supabase, Vercel & Netlify — designed in Figma and shipped from VS Code & Android Studio."
+    },
+    {
+      "q": "What drives your engineering mindset?",
+      "a": "Turning real-world needs—from billing systems to café apps—into fast, reliable products."
+    }
+  ],
+  "orbit_skills": [
+    "reactnative",
+    "javascript",
+    "react",
+    "nextdotjs",
+    "laravel",
+    "nodedotjs",
+    "firebase",
+    "tailwindcss"
+  ],
+  "tech_rings": [
+    {
+      "title": "LANGUAGES & CORE",
+      "color": "#FF8A3D",
+      "items": [
+        "javascript",
+        "openjdk",
+        "php",
+        "dart",
+        "ruby",
+        "html5",
+        "css",
+        "mysql",
+        "sqlite",
+        "postgresql",
+        "typescript",
+        "gnubash"
+      ]
+    },
+    {
+      "title": "FRAMEWORKS & DATA",
+      "color": "#FFD45C",
+      "items": [
+        "react",
+        "reactnative",
+        "nextdotjs",
+        "vuedotjs",
+        "laravel",
+        "nodedotjs",
+        "tailwindcss",
+        "bootstrap",
+        "vite",
+        "firebase",
+        "supabase",
+        "flutter"
+      ]
+    },
+    {
+      "title": "INFRA & TOOLING",
+      "color": "#8FD694",
+      "items": [
+        "vercel",
+        "netlify",
+        "git",
+        "github",
+        "visualstudiocode",
+        "figma",
+        "intellijidea",
+        "androidstudio",
+        "githubactions",
+        "docker",
+        "postman",
+        "linux"
+      ]
+    }
+  ],
+  "competitive": [
+    {
+      "slug": "leetcode",
+      "name": "LeetCode",
+      "handle": "@Emmanuel17-tech",
+      "stat_value": "150+",
+      "stat_label": "Problems Solved",
+      "sub_label": "DSA & Algorithms Practice",
+      "progress": 0.65,
+      "color": "#FF8A3D",
+      "url": "https://leetcode.com/"
+    },
+    {
+      "slug": "codechef",
+      "name": "CodeChef",
+      "handle": "@Emmanuel17-tech",
+      "stat_value": "2★",
+      "stat_label": "Competitive Coding",
+      "sub_label": "Logic & Time Complexity",
+      "progress": 0.58,
+      "color": "#FF9EB1",
+      "url": "https://www.codechef.com/"
+    },
+    {
+      "slug": "geeksforgeeks",
+      "name": "GeeksforGeeks",
+      "handle": "@Emmanuel17-tech",
+      "stat_value": "120+",
+      "stat_label": "Practice Problems",
+      "sub_label": "Core CS & Data Structures",
+      "progress": 0.62,
+      "color": "#8FD694",
+      "url": "https://www.geeksforgeeks.org/"
+    },
+    {
+      "slug": "hackerrank",
+      "name": "HackerRank",
+      "handle": "@Emmanuel17-tech",
+      "stat_value": "5★",
+      "stat_label": "Java • JS • SQL",
+      "sub_label": "Problem Solving & Web",
+      "progress": 0.80,
+      "color": "#FFD45C",
+      "url": "https://www.hackerrank.com/"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SK-JFCIVILENG",
+      "description": "Civil engineering firm web showcase and project portfolio built with responsive HTML5, CSS3, and Tailwind CSS.",
+      "language": "HTML",
+      "tech": ["html5", "css", "tailwindcss", "javascript"],
+      "stars": 0,
+      "forks": 0,
+      "color": "#FF8A3D",
+      "url": "https://github.com/Emmanuel17-tech/SK-JFCIVILENG"
+    },
+    {
+      "name": "Malaz-Company",
+      "description": "Modern company web platform and service showcase built with React, Next.js, Tailwind CSS, and Vercel.",
+      "language": "JavaScript",
+      "tech": ["react", "nextdotjs", "tailwindcss", "vercel"],
+      "stars": 0,
+      "forks": 0,
+      "color": "#FFD45C",
+      "url": "https://github.com/Emmanuel17-tech/Malaz-Company"
+    },
+    {
+      "name": "Billingsystemcreation",
+      "description": "Automated billing, invoicing, and receipt management web application powered by PHP, Laravel, and MySQL.",
+      "language": "PHP",
+      "tech": ["php", "laravel", "mysql", "bootstrap"],
+      "stars": 0,
+      "forks": 0,
+      "color": "#8FD694",
+      "url": "https://github.com/Emmanuel17-tech/Billingsystemcreation"
+    },
+    {
+      "name": "CafeAppProject",
+      "description": "Cross-platform café ordering and menu management mobile app crafted with React Native, Firebase, and Node.js.",
+      "language": "JavaScript",
+      "tech": ["reactnative", "firebase", "nodedotjs", "androidstudio"],
+      "stars": 0,
+      "forks": 0,
+      "color": "#FF9EB1",
+      "url": "https://github.com/Emmanuel17-tech/CafeAppProject"
+    }
+  ],
+  "links": [
+    { "label": "Email", "slug": "gmail", "accent": "#FF8A3D", "url": "mailto:emmanuelwani22020@gmail.com" },
+    { "label": "GitHub", "slug": "github", "accent": "#F3EEE6", "url": "https://github.com/Emmanuel17-tech" },
+    { "label": "LinkedIn", "slug": "linkedin", "accent": "#FFD45C", "url": "https://www.linkedin.com/in/emmanuel-john-85bb65223/" },
+    { "label": "Instagram", "slug": "instagram", "accent": "#FF9EB1", "url": "https://www.instagram.com/emmanuel254256/" },
+    { "label": "TikTok", "slug": "tiktok", "accent": "#8FD694", "url": "https://www.tiktok.com/@usernamejessi2020?lang=en-GB" },
+    { "label": "Repos", "slug": "git", "accent": "#FF8A3D", "url": "https://github.com/Emmanuel17-tech?tab=repositories" },
+    { "label": "Projects", "slug": "vercel", "accent": "#FFD45C", "url": "https://github.com/Emmanuel17-tech?tab=projects" }
+  ]
+}
